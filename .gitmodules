@@ -1,0 +1,20 @@
+[submodule "codecrafters-shell-rust"]
+    path = codecrafters-shell-rust
+    url = https://git.codecrafters.io/e2235fa349564978.git
+    branch = staging
+
+[submodule "codecrafters-shell-cpp"]
+    path = codecrafters-shell-cpp
+    url = https://git.codecrafters.io/2304c5af3d95eb0c.git
+
+[submodule "codecrafters-interpreter-c"]
+    path = codecrafters-interpreter-c
+    url = https://git.codecrafters.io/6a1863cac3ff8607.git
+
+[submodule "codecrafters-git-cpp"]
+    path = codecrafters-git-cpp
+    url = https://git.codecrafters.io/e2235fa349564978.git
+
+[submodule "codecrafters-dns-server-typescript"]
+    path = codecrafters-dns-server-typescript
+    url = https://git.codecrafters.io/677ed4f8cbdaaf6f.git
